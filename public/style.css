@@ -1,0 +1,16 @@
+.post{
+    color: maroon;
+}
+.user{
+    background-color: blanchedalmond;
+}
+.content{
+    font-style: italic;
+}
+.link{
+    color: rgb(8, 6, 6);
+    margin-right: 5px;
+}
+button{
+    margin-top: 5px;
+}
